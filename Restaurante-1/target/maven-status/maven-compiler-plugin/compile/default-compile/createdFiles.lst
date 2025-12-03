@@ -1,0 +1,12 @@
+edu\sistema\dto\PerfilDto.class
+edu\sistema\Restaurante1Application.class
+edu\sistema\service\ClienteService.class
+edu\sistema\feign\UsuarioFeign.class
+edu\sistema\controller\ClienteController.class
+edu\sistema\entity\Cliente.class
+edu\sistema\dto\ClienteDto.class
+edu\sistema\dto\UsuarioDto.class
+edu\sistema\config\CorsConfig.class
+edu\sistema\mapper\ClienteMapper.class
+edu\sistema\repository\ClienteRepository.class
+edu\sistema\service\impl\ClienteServiceImpl.class

@@ -1,0 +1,12 @@
+C:\SprinTool Ejercicios\Restaurante-1\src\main\java\edu\sistema\config\CorsConfig.java
+C:\SprinTool Ejercicios\Restaurante-1\src\main\java\edu\sistema\controller\ClienteController.java
+C:\SprinTool Ejercicios\Restaurante-1\src\main\java\edu\sistema\dto\ClienteDto.java
+C:\SprinTool Ejercicios\Restaurante-1\src\main\java\edu\sistema\dto\PerfilDto.java
+C:\SprinTool Ejercicios\Restaurante-1\src\main\java\edu\sistema\dto\UsuarioDto.java
+C:\SprinTool Ejercicios\Restaurante-1\src\main\java\edu\sistema\entity\Cliente.java
+C:\SprinTool Ejercicios\Restaurante-1\src\main\java\edu\sistema\feign\UsuarioFeign.java
+C:\SprinTool Ejercicios\Restaurante-1\src\main\java\edu\sistema\mapper\ClienteMapper.java
+C:\SprinTool Ejercicios\Restaurante-1\src\main\java\edu\sistema\repository\ClienteRepository.java
+C:\SprinTool Ejercicios\Restaurante-1\src\main\java\edu\sistema\Restaurante1Application.java
+C:\SprinTool Ejercicios\Restaurante-1\src\main\java\edu\sistema\service\ClienteService.java
+C:\SprinTool Ejercicios\Restaurante-1\src\main\java\edu\sistema\service\impl\ClienteServiceImpl.java
