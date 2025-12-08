@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 
 import edu.sistema.dto.UsuarioDto;
 
-@FeignClient(name = "SpringSecurityWeb")
+@FeignClient(name = "SpringSecurityWeb",  url = "http://34.59.44.227:7071")
 public interface UsuarioFeign {
 
 
